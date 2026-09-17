@@ -17,6 +17,7 @@ Note : le nom retenu est « High CBD Shop » (interprétation de « high bd shop
 - Catégories : Résines, Fleurs, Huiles, Accessoires.
 - Fiche produit : galerie, variantes (poids/contenance) et prix, description, taux CBD/THC, origine, badge « Analysé en laboratoire », bouton de consultation/téléchargement du certificat.
 - Panier et page de commande (récapitulatif + coordonnées ; le paiement en ligne s'ajoute dans un second temps).
+- prix dégressif/quantité
 - Pages légales et à propos, mentions de conformité et vérification d'âge à la première visite.
 
 ## Espace administrateur
@@ -25,6 +26,7 @@ Note : le nom retenu est « High CBD Shop » (interprétation de « high bd shop
 - Tableau de bord : produits, catégories, stock, commandes.
 - Ajout/édition de produits : photos, prix, variantes, taux de CBD, catégorie, statut publié/brouillon.
 - Gestion des fournisseurs et des commandes reçues.
+- integration directement depuis le site du fournisseur
 
 ## Dropshipping
 
